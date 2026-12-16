@@ -1,0 +1,6 @@
+{
+  "name": "Solaklı Vadisi",
+  "description": "Dernekpazarı, Çaykara ve Solaklı Vadisi için kapsamlı Karadeniz kültürü, Romeika sözlük, köy tarihi, fıkra ve bölge rehberi uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

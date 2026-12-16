@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Solaklı Vadisi</string>
+    <string name="app_subtitle">Dernekpazarı • Çaykara • Solaklı Vadisi Rehberi</string>
+    <string name="tab_dictionary">Sözlük</string>
+    <string name="tab_history">Tarih</string>
+    <string name="tab_stories">Hikaye &amp; Ezgi</string>
+    <string name="tab_guide">Rehber</string>
+    <string name="romeika_title">Romeika &amp; Yöresel Sözlük</string>
+    <string name="romeika_hint">Türkçe veya Romeika kelime/cümle yazın...</string>
+    <string name="romeika_translate_btn">Çevir</string>
+    <string name="romeika_mic_desc">Mikrofonla sesli arama</string>
+    <string name="romeika_listen_normal">Yöresel Aksanla Dinle</string>
+    <string name="romeika_listen_slow">Yavaş Okunuş</string>
+    <string name="history_title">Tarih &amp; Köy Geçmişi</string>
+    <string name="history_hint">Köy, yayla veya tarih hakkında sorun...</string>
+    <string name="stories_title">Fıkralar, Hikayeler &amp; Ezgiler</string>
+    <string name="guide_title">Bölge Rehberi &amp; Muhabbet</string>
+    <string name="community_join_btn">Yöre Muhabbet Odasına Katıl</string>
+    <string name="community_edit_btn">Bağlantıyı Düzenle</string>
+</resources>
